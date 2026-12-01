@@ -1,0 +1,45 @@
+{
+  "model_name": "RandomForest + TF-IDF",
+  "trained_at": "2026-12-01T04:05:23.120624+00:00",
+  "dataset_path": "data\\ml_training_data.csv",
+  "dataset_sha256": "aa8f90db3b748200df28188714d35cd3d1a44148840ffb5f0f3578322044bfed",
+  "samples_total": 1080,
+  "samples_train": 810,
+  "samples_test": 270,
+  "classes": [
+    "Cambio de adscripción",
+    "Constancias",
+    "Incidencias de pago",
+    "Licencias y permisos"
+  ],
+  "accuracy": 1.0,
+  "precision_weighted": 1.0,
+  "recall_weighted": 1.0,
+  "f1_weighted": 1.0,
+  "confusion_matrix": [
+    [
+      68,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      67,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      68,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      67
+    ]
+  ]
+}
