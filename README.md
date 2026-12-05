@@ -115,4 +115,4 @@ git status
 git commit -m "Crear prototipo EduGestión IA"
 ```
 
-No se ha configurado un remoto de GitHub; el proyecto no se ha publicado. Antes de publicar, revisa `git status` y confirma que `.env`, la base de datos y `chroma_db/` no estén incluidos.
+El remoto `origin` está configurado para `https://github.com/aloJazDiazOr/ProyectoFinal_IA`. Al preparar esta documentación, la rama local `main` seguía `origin/main` sin cambios pendientes. Antes de compartir el repositorio, revisa `git status` y confirma que `.env`, la base de datos y `chroma_db/` no estén incluidos.

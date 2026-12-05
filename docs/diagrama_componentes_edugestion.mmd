@@ -1,0 +1,14 @@
+flowchart LR
+  U[Personal administrativo] --> UI[Aplicación web Streamlit<br/>app.py]
+  UI --> DB[SQLAlchemy<br/>SQLite: solicitudes, catálogos,<br/>predicciones, respuestas e historial]
+  UI --> ML[Clasificador<br/>TF-IDF + Random Forest]
+  ML --> ART[request_classifier.joblib<br/>evaluation_metrics.json]
+  UI --> RAG[Servicio documental<br/>PyMuPDF: extrae y segmenta PDF]
+  RAG --> EMB[Ollama<br/>nomic-embed-text]
+  EMB --> CH[ChromaDB<br/>fragmentos y embeddings]
+  UI --> QW[Asistente local<br/>Qwen mediante Ollama]
+  CH --> QW
+  QW --> UI
+  CH --> OPENAI[OpenAI Responses API<br/>opcional, requiere clave]
+  OPENAI --> UI
+  PDF[PDF ficticio o PDF de prueba] --> RAG
